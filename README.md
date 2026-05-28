@@ -1,2 +1,3 @@
-# HarborNet
-HarborNet：A Robust Lightweight Fusion Network for Optical-SAR Land Cover Classification
+# ConfluNet
+
+**ConfluNet: Efficient Bottleneck Cross-Modal Fusion for Optical and SAR Land Cover Classification**
